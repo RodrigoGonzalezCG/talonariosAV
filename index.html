@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Notas de Devolución - American Vending</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Generador de Notas de Devolución</h1>
+            <p>American Vending</p>
+        </div>
+        
+        <form id="form" class="form">
+            <div class="form-group">
+                <label for="storeName">Nombre de la tienda/depósito:</label>
+                <input type="text" id="storeName" name="storeName" required>
+            </div>
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="startNumber">Número de inicio:</label>
+                    <input type="number" id="startNumber" name="startNumber" min="1" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="endNumber">Número de fin:</label>
+                    <input type="number" id="endNumber" name="endNumber" min="1" required>
+                </div>
+            </div>
+            
+            <div class="info-message">
+                <p>Se generarán archivos numerados desde <span id="startInfo">1</span> hasta <span id="endInfo">1</span></p>
+            </div>
+            
+            <button type="submit" class="download-btn">Descargar PDF</button>
+        </form>
+        
+        <div id="status" class="status"></div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
